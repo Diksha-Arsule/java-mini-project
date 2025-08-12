@@ -1,0 +1,76 @@
+S C:\Users\Diksha\Java> javac Student.java GradeManagement.java
+PS C:\Users\Diksha\Java> java GradeManagement
+=== Student Grade Management System ===
+
+1. Add Student   
+2. View Students 
+3. Search by Roll
+4. Delete by Roll
+5. Exit
+Choose: 1
+Enter Roll No: 381
+Roll exists. Overwrite (Y/N)? Y
+Enter Name: Prachi   
+Enter number of subjects: 3
+Enter marks for subject 1: 67
+Enter marks for subject 2: 63
+Enter marks for subject 3: 68
+Student added: Roll: 381, Name: Prachi, Marks: 67.0,63.0,68.0, Total: 198.0, Avg: 66.00, Grade: C
+
+1. Add Student
+2. View Students
+3. Search by Roll
+4. Delete by Roll
+5. Exit
+Choose: 1
+Enter Roll No: 383
+Enter Name: Kajal 
+Enter number of subjects: 3
+Enter marks for subject 1: 56
+Enter marks for subject 2: 64
+Enter marks for subject 3: 68
+Student added: Roll: 383, Name: Kajal, Marks: 56.0,64.0,68.0, Total: 188.0, Avg: 62.67, Grade: C
+
+1. Add Student
+2. View Students
+3. Search by Roll
+4. Delete by Roll
+5. Exit
+Choose: 2
+Roll: 382, Name: Diksha, Marks: 43.0,45.0,42.0,48.0, Total: 178.0, Avg: 44.50, Grade: D
+Roll: 381, Name: Prachi, Marks: 67.0,63.0,68.0, Total: 198.0, Avg: 66.00, Grade: C
+Roll: 383, Name: Kajal, Marks: 56.0,64.0,68.0, Total: 188.0, Avg: 62.67, Grade: C
+
+1. Add Student
+2. View Students
+3. Search by Roll
+4. Delete by Roll
+5. Exit
+Choose: 3
+Enter roll to search: 381
+Roll: 381, Name: Prachi, Marks: 67.0,63.0,68.0, Total: 198.0, Avg: 66.00, Grade: C
+
+1. Add Student
+2. View Students
+3. Search by Roll
+4. Delete by Roll
+5. Exit
+Choose: 4
+Enter roll to delete: 382
+Deleted student with roll 382
+
+1. Add Student
+2. View Students
+3. Search by Roll
+4. Delete by Roll
+5. Exit
+Choose: 2
+Roll: 381, Name: Prachi, Marks: 67.0,63.0,68.0, Total: 198.0, Avg: 66.00, Grade: C
+Roll: 383, Name: Kajal, Marks: 56.0,64.0,68.0, Total: 188.0, Avg: 62.67, Grade: C
+
+1. Add Student
+2. View Students
+3. Search by Roll
+4. Delete by Roll
+5. Exit
+Choose: 
